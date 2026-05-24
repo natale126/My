@@ -1,6 +1,5 @@
-streamlit
+pip install
+streamlit 
+numpy pandas
+scipy plotly 
 yfinance
-pandas
-numpy
-scipy
-plotly
